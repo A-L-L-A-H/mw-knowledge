@@ -16,8 +16,8 @@
     "./schema": "./dist/schemas/knowledge-record.schema.json",
     "./provenance-schema": "./dist/schemas/provenance-graph.schema.json",
     "./source-artifact-schema": "./dist/schemas/source-artifact-manifest.schema.json",
-    "./ontology/*": "./ontology/*",
-    "./profiles/*": "./profiles/*"
+    "./ontology/*": "./dist/ontology/*",
+    "./profiles/*": "./dist/profiles/*"
   },
   "files": [
     "dist",

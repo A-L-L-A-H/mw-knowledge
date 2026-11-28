@@ -17,6 +17,8 @@
     "composite": false
   },
   "include": [
-    "src/**/*.ts"
+    "src/**/*.ts",
+    "ontology/**/*",
+    "profiles/**/*"
   ]
 }
