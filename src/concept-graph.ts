@@ -1,4 +1,4 @@
-import { isRecord } from '@moonwitness/types';
+import { isRecord } from './type-utils.js';
 import { hashCanonicalJson } from './canonical-json.js';
 import {
   resolveKnowledgeIdentity,

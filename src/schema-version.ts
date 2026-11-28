@@ -1,4 +1,4 @@
-import { isRecord } from '@moonwitness/types';
+import { isRecord } from './type-utils.js';
 import { Ajv2020 } from 'ajv/dist/2020.js';
 import * as formatsModule from 'ajv-formats';
 import type { KnowledgeValidationIssue, KnowledgeValidationResult } from './types.js';

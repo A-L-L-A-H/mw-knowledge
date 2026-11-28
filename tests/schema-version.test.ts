@@ -18,16 +18,16 @@ function readJson(relativePath: string): Record<string, unknown> {
   >;
 }
 
-const registrySchema = readJson('../../../ontology/versions/version-registry.schema.json');
-const registry = readJson('../../../ontology/versions/registry.json');
+const registrySchema = readJson('../ontology/versions/version-registry.schema.json');
+const registry = readJson('../ontology/versions/registry.json');
 const ontologyRecordSchema = readJson(
-  '../../../ontology/versions/ontology/1.0.0/knowledge-record.schema.json'
+  '../ontology/versions/ontology/1.0.0/knowledge-record.schema.json'
 );
 const provenanceSchema = readJson(
-  '../../../ontology/versions/ontology/1.0.0/provenance-graph.schema.json'
+  '../ontology/versions/ontology/1.0.0/provenance-graph.schema.json'
 );
 const corpusManifestSchema = readJson(
-  '../../../ontology/versions/corpus/1.0.0/source-artifact-manifest.schema.json'
+  '../ontology/versions/corpus/1.0.0/source-artifact-manifest.schema.json'
 );
 const availableSchemaPaths = new Set([
   'ontology/1.0.0/knowledge-record.schema.json',
@@ -64,14 +64,14 @@ describe('knowledge schema version baselines', () => {
       ontology: { current: '1.0.0' },
       corpus: { current: '1.0.0' },
     });
-    expect(readJson('../../../packages/knowledge/schemas/knowledge-record.schema.json')).toEqual(
+    expect(readJson('../schemas/knowledge-record.schema.json')).toEqual(
       ontologyRecordSchema
     );
-    expect(readJson('../../../packages/knowledge/schemas/provenance-graph.schema.json')).toEqual(
+    expect(readJson('../schemas/provenance-graph.schema.json')).toEqual(
       provenanceSchema
     );
     expect(
-      readJson('../../../packages/knowledge/schemas/source-artifact-manifest.schema.json')
+      readJson('../schemas/source-artifact-manifest.schema.json')
     ).toEqual(corpusManifestSchema);
 
     const validateRegistry = new Ajv2020({ allErrors: true, strict: true }).compile(registrySchema);
