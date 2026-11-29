@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, dev]
   pull_request:
-    branches: [main]
+    branches: [main, dev]
   workflow_dispatch:
 
 permissions:
@@ -70,7 +70,7 @@ jobs:
 
       - name: Observability endpoints
         run: |
-
+          grep -R --include='*.ts' --include='*.tsx' --include='*.js' -E '/health|/metrics' src apps packages 2>/dev/null || echo "No /health or /metrics in service source"
   security:
     name: Security
     runs-on: ubuntu-24.04
