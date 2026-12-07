@@ -1,45 +1,38 @@
 ﻿{
-    "name":  "@moonwitness/knowledge",
-    "version":  "1.0.0-rc.1",
-    "description":  "Offline typed core knowledge record contracts and validation",
-    "license": "ISC",
-    "publishConfig": { "access": "public" },
-    "repository": { "type": "git", "url": "https://github.com/A-L-L-A-H/mw-knowledge.git" },
-    "files":  [
-                  "dist",
-                  "ontology",
-                  "profiles"
-              ],
-    "engines":  {
-                    "node":  "\u003e=20"
-                },
-    "type":  "module",
-    "main":  "./dist/src/index.js",
-    "types":  "./dist/src/index.d.ts",
-    "exports":  {
-                    ".":  {
-                              "types":  "./dist/src/index.d.ts",
-                              "import":  "./dist/src/index.js"
-                          },
-                    "./schema":  "./dist/schemas/knowledge-record.schema.json",
-                    "./provenance-schema":  "./dist/schemas/provenance-graph.schema.json",
-                    "./source-artifact-schema":  "./dist/schemas/source-artifact-manifest.schema.json",
-                    "./ontology/*":  "./dist/ontology/*",
-                    "./profiles/*":  "./dist/profiles/*"
-                },
-    "scripts":  {
-                    "build":  "tsc -p tsconfig.json",
-                    "typecheck":  "tsc --noEmit -p tsconfig.test.json",
-                    "test":  "vitest run"
-                },
-    "dependencies":  {
-                         "ajv":  "^8.20.0",
-                         "ajv-formats":  "^3.0.1"
-                     },
-    "devDependencies":  {
-                            "@types/node":  "^26.6.4",
-                            "typescript":  "~5.7.3",
-                            "vitest":  "5.0.3"
-                        }
+  "name": "@moonwitness/knowledge",
+  "version": "1.0.0-rc.1",
+  "description": "Offline typed core knowledge record contracts and validation",
+  "license": "ISC",
+  "publishConfig": { "access": "public" },
+  "repository": { "type": "git", "url": "https://github.com/A-L-L-A-H/mw-knowledge.git" },
+  "files": ["dist", "ontology", "profiles"],
+  "engines": { "node": ">=20" },
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    },
+    "./schema": "./dist/schemas/knowledge-record.schema.json",
+    "./provenance-schema": "./dist/schemas/provenance-graph.schema.json",
+    "./source-artifact-schema": "./dist/schemas/source-artifact-manifest.schema.json",
+    "./ontology/*": "./dist/ontology/*",
+    "./profiles/*": "./dist/profiles/*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.4",
+    "typescript": "~5.7.3",
+    "vitest": "5.0.3"
+  }
 }
-
