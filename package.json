@@ -1,11 +1,13 @@
-{
+﻿{
   "name": "@moonwitness/knowledge",
   "version": "1.0.0-rc.1",
   "description": "Offline typed core knowledge record contracts and validation",
+  "license": "ISC",
+  "publishConfig": { "access": "public" },
+  "repository": { "type": "git", "url": "https://github.com/A-L-L-A-H/mw-knowledge.git" },
+  "files": ["dist", "ontology", "profiles"],
+  "engines": { "node": ">=20" },
   "type": "module",
-  "engines": {
-    "node": "24.x"
-  },
   "main": "./dist/src/index.js",
   "types": "./dist/src/index.d.ts",
   "exports": {
@@ -19,11 +21,6 @@
     "./ontology/*": "./dist/ontology/*",
     "./profiles/*": "./dist/profiles/*"
   },
-  "files": [
-    "dist",
-    "ontology",
-    "profiles"
-  ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc --noEmit -p tsconfig.test.json",
@@ -36,6 +33,6 @@
   "devDependencies": {
     "@types/node": "^26.6.4",
     "typescript": "~5.7.3",
-    "vitest": "^5.0.3"
+    "vitest": "5.0.3"
   }
 }
